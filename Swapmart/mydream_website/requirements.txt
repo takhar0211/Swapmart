@@ -34,7 +34,6 @@ pyTelegramBotAPI==4.14.0
 python-bidi==0.4.2
 python-telegram-bot==20.6
 pyttsx3==2.90
-pywin32==306
 PyYAML==6.0.1
 qrcode==7.4.2
 requests==2.31.0
@@ -53,3 +52,4 @@ typing_extensions==4.8.0
 tzdata==2023.4
 urllib3==2.1.0
 virtualenv==20.25.0
+
